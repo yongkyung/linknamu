@@ -11,7 +11,6 @@ export default function ProfileHeader({ profile }: { profile: Profile }) {
         width={128}
         height={128}
         priority
-        unoptimized
         className="h-28 w-28 rounded-full border-2 border-emerald-600 object-cover sm:h-32 sm:w-32"
       />
       <h1 className="mt-5 text-2xl font-bold">{profile.name}</h1>
